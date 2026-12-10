@@ -1,6 +1,7 @@
 {
   "name": "code-review",
   "owner": { "name": "YKehinde" },
+  "description": "A code review skill that checks a change on three separate axes: Defects, Standards and Spec.",
   "plugins": [
     {
       "name": "code-review",
