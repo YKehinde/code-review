@@ -1,0 +1,19 @@
+{
+  "name": "code-review",
+  "displayName": "Code Review",
+  "description": "Three-axis review of a branch or diff: Defects, Standards and Spec, reported separately.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "review",
+    "spec",
+    "standards",
+    "accessibility"
+  ],
+  "homepage": "https://github.com/YKehinde/code-review",
+  "repository": "https://github.com/YKehinde/code-review",
+  "author": {
+    "name": "YKehinde"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "code-review",
+  "owner": { "name": "YKehinde" },
+  "plugins": [
+    {
+      "name": "code-review",
+      "source": "./",
+      "description": "Three-axis review of a branch or diff: Defects, Standards and Spec, reported separately."
+    }
+  ]
+}
